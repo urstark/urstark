@@ -27,11 +27,14 @@ Just someone curious about tech, figuring out how things work under the hood, an
 
 <br />
 
-<p align="left">
-<img src="https://github-streaks.fiedler.sh/?user=urstark&hide_border=true&background=FCF3EB&currStreakLabel=8A7366&ring=F9008F&fire=FCA311&sideLabels=8A7366&currStreakNum=8A7366&sideNums=8A7366&dates=8A7366" height="165" />
-<img src="https://github-readme-stats-k4xr.vercel.app/api/top-langs/?username=urstark&layout=compact&hide_border=true&title_color=F9008F&text_color=8A7366&bg_color=FCF3EB" height="165" />
+#### Github Stuffs
 
-<img src="https://github-profile-trophy.screw-hand.vercel.app/?username=urstark&no-frame=true&row=1&margin-w=10&title_color=FFFFFF&bg_color=0D1117" />
+<p align="left">
+  <img src="https://chlorophyll.chwrryon.top/stats/urstark?frame=catface&decor=ribbon&tfont=slopness&tcolor=rgb(235,0,160)" width="723" />
+<br />
+  <img src="https://github-streaks.fiedler.sh/?user=urstark&hide_border=true&background=FCF3EB&currStreakLabel=8A7366&ring=F9008F&fire=FCA311&sideLabels=8A7366&currStreakNum=8A7366&sideNums=8A7366&dates=8A7366" height="165" />
+  <img src="https://github-readme-stats-k4xr.vercel.app/api/top-langs/?username=urstark&layout=compact&hide_border=true&title_color=F9008F&text_color=8A7366&bg_color=FCF3EB" height="165" />
+  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=urstark&no-frame=true&row=1&margin-w=13&title_color=FFFFFF&bg_color=0D1117" />
 </p>
 
 <br />
