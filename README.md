@@ -21,44 +21,27 @@ Just someone curious about tech, figuring out how things work under the hood, an
 
 <br clear="both" />
 
-<img src="assets/divider.svg" />
-
 #### Languages & Frameworks I use
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,go,html,css,react,nextjs,tailwind,vite,nodejs,fastapi,flask,postgres,mongodb,redis,supabase,firebase,cloudflare,workers,docker,git,github,linux,ubuntu,bash&perline=13&theme=dark" />
 
 <br />
 
-#### Github Stats
+<p align="left">
+<img src="https://github-streaks.fiedler.sh/?user=urstark&hide_border=true&background=FCF3EB&currStreakLabel=8A7366&ring=F9008F&fire=FCA311&sideLabels=8A7366&currStreakNum=8A7366&sideNums=8A7366&dates=8A7366" height="165" />
+<img src="https://github-readme-stats-k4xr.vercel.app/api/top-langs/?username=urstark&layout=compact&hide_border=true&title_color=F9008F&text_color=8A7366&bg_color=FCF3EB" height="165" />
 
-<img src="https://chlorophyll.chwrryon.top/stats/urstark?frame=catface&decor=ribbon&tfont=slopness&tcolor=rgb(235,0,160)" />
-
-<img src="assets/divider.svg" />
-
-<p align="center">
-  <img src="https://github-streaks.fiedler.sh/?user=urstark&hide_border=true&background=FCF3EB&currStreakLabel=8A7366&ring=F9008F&fire=FCA311&sideLabels=8A7366&currStreakNum=8A7366&sideNums=8A7366&dates=8A7366" height="165" />
-  <img src="https://github-readme-stats-k4xr.vercel.app/api/top-langs/?username=urstark&layout=compact&hide_border=true&title_color=F9008F&text_color=8A7366&bg_color=FCF3EB" height="165" />
+<img src="https://github-profile-trophy.screw-hand.vercel.app/?username=urstark&no-frame=true&row=1&margin-w=10&title_color=FFFFFF&bg_color=0D1117" />
 </p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=urstark&no-frame=true&row=1&margin-w=10&title_color=FFFFFF&bg_color=0D1117" />
-</p> 
 
 <br />
 
 > [!TIP]
 > Always happy to chat or collaborate on interesting open projects, contact me at [urstarkz@proton.me](mailto:urstarkz@proton.me)
+> >
+> ⭐ <em>Stars on any repo if you liked it :)
 
 <br />
-
-<p align="center">⭐ <em>Stars on any repo if you liked it :)</em></p>
-
-<br />
-<br />
-
-<p align="center">
-  <img src="assets/wordmark.svg" alt="Wordmark" width="450"/>
-</p>
 
 <img src="assets/divider.svg" />
 
