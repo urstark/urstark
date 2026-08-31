@@ -9,26 +9,31 @@
 
 <!-- Typing Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=22&pause=1300&color=FFFFFF&center=true&vCenter=true&width=680&lines=Student.+Developer.+Open+Source+Enthusiast.;Building+simple%2C+creative+solutions.;Always+learning+something+new+every+day." />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=22&pause=1300&color=FFFFFF&center=true&vCenter=true&width=680&lines=Developer.+Open+Source+Enthusiast.;Building+simple%2C+creative+solutions.;Always+learning+something+new." />
 </p>
 
-<p align="center">
-  <img align="left" src="assets/intro.svg" alt="Intro" width="60%" />
-  <img align="right" src="assets/portrait.svg" alt="Portrait" width="20%" />
-</p>
+
+<img align="right" src="assets/portrait.svg" alt="Portrait" width="160" />
+
+### Hieee 🐱
+
+Just someone curious about tech, figuring out how things work under the hood, and i like open source, self-hosting my own things, and privacy.
+
 <br clear="both" />
 
-<p align="center">
-  <img src="assets/about.svg" alt="About Me" width="100%" />
-</p>
+<img src="assets/divider.svg" />
 
-## Github Stats
+#### Languages & Frameworks I use
 
-<p align="center">
-  <img src="https://chlorophyll.chwrryon.top/stats/urstark?frame=catface&decor=ribbon&tfont=slopness&tcolor=rgb(235,0,160)" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,ts,js,go,html,css,react,nextjs,tailwind,vite,nodejs,fastapi,flask,postgres,mongodb,redis,supabase,firebase,cloudflare,workers,docker,git,github,linux,ubuntu,bash&perline=13&theme=dark" />
 
-<p align="center"><img src="assets/divider.svg" /></p>
+<br />
+
+#### Github Stats
+
+<img src="https://chlorophyll.chwrryon.top/stats/urstark?frame=catface&decor=ribbon&tfont=slopness&tcolor=rgb(235,0,160)" />
+
+<img src="assets/divider.svg" />
 
 <p align="center">
   <img src="https://github-streaks.fiedler.sh/?user=urstark&hide_border=true&background=FCF3EB&currStreakLabel=8A7366&ring=F9008F&fire=FCA311&sideLabels=8A7366&currStreakNum=8A7366&sideNums=8A7366&dates=8A7366" height="165" />
@@ -39,22 +44,14 @@
   <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=urstark&no-frame=true&row=1&margin-w=10&title_color=FFFFFF&bg_color=0D1117" />
 </p> 
 
-## 📖 Currently Exploring
+<br />
 
-- Integrating **AI & LLMs** to automate workflows and add intelligence
-- Fine-tuning **Prompt Engineering** for agents and RAG systems
-- Building complete **Web Apps** with React, Next.js, and Node.js
-- Creating custom **Telegram bots** and automation scripts
+> [!TIP]
+> Always happy to chat or collaborate on interesting open projects, contact me at [urstarkz@proton.me](mailto:urstarkz@proton.me)
 
 <br />
 
-## ✨ Open to Collaborate
-
-I'm actively looking to collaborate on interesting and purposeful projects. Whether it's AI integration, full-stack web development, or creative automation scripts - if you have an idea, let's build it!
-
-<br />
-
-<p align="center">⭐ <em>Stars on any repo genuinely keep the momentum going!</em></p>
+<p align="center">⭐ <em>Stars on any repo if you liked it :)</em></p>
 
 <br />
 <br />
@@ -63,7 +60,7 @@ I'm actively looking to collaborate on interesting and purposeful projects. Whet
   <img src="assets/wordmark.svg" alt="Wordmark" width="450"/>
 </p>
 
-<p align="center"><img src="assets/divider.svg" /></p>
+<img src="assets/divider.svg" />
 
 <p align="center">
   <img src="assets/footer.svg" width="150" />
@@ -72,7 +69,6 @@ I'm actively looking to collaborate on interesting and purposeful projects. Whet
        <img src="https://lanyard.cnrad.dev/api/954717884339355688?bg=FCF3EB&theme=light&showDisplayName=true&hideActivity=true&idleMessage=Maybe%20Sleeping%20rn" />
   </a>
 </p>
-
 
 <p align="center">
   <a href="https://urstark.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-FCF3EB?style=for-the-badge&logo=vercel&logoColor=FCA311"/></a>
