@@ -2,39 +2,21 @@
      STARK - GitHub Profile README
      ══════════════════════════════════════════════════════════ -->
 
-<!-- Visitor Counter -->
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=urstark&style=flat-square&color=0D1117&labelColor=0D1117&label=profile+views" />
-</p>
-
-<!-- Typing Header -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=22&pause=1300&color=FFFFFF&center=true&vCenter=true&width=680&lines=Developer.+Open+Source+Enthusiast.;Building+simple%2C+creative+solutions.;Always+learning+something+new." />
-</p>
-
-
 <img align="right" src="assets/portrait.svg" alt="Portrait" width="160" />
 
-### Hieee 🐱
+### Hieee, I'm Stark
 
-Just someone curious about tech, figuring out how things work under the hood, and i like open source, self-hosting my own things, and privacy.
+Self-taught systems and full-stack developer building self-hosted tools, bots, media pipelines, and desktop utilities in Go, TypeScript, and Python. Into open source, self-hosting, and privacy.
 
 <br clear="both" />
-
-#### Languages & Frameworks I use
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,go,html,css,react,nextjs,tailwind,vite,nodejs,fastapi,flask,postgres,mongodb,redis,supabase,firebase,cloudflare,workers,docker,git,github,linux,ubuntu,bash&perline=13&theme=dark" />
-
-<br />
 
 #### Github Stuffs
 
 <p align="left">
-  <img src="https://chlorophyll.chwrryon.top/stats/urstark?frame=catface&decor=ribbon&tfont=slopness&tcolor=rgb(235,0,160)" width="723" />
+  <img src="https://chlorophyll.chwrryon.top/stats/urstark?frame=catface&decor=ribbon&tfont=slopness&tcolor=rgb(235,0,160)" width="593" />
 <br />
-  <img src="https://github-streaks.fiedler.sh/?user=urstark&hide_border=true&background=FCF3EB&currStreakLabel=8A7366&ring=F9008F&fire=FCA311&sideLabels=8A7366&currStreakNum=8A7366&sideNums=8A7366&dates=8A7366" height="165" />
-  <img src="https://github-readme-stats-k4xr.vercel.app/api/top-langs/?username=urstark&layout=compact&hide_border=true&title_color=F9008F&text_color=8A7366&bg_color=FCF3EB" height="165" />
-  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=urstark&no-frame=true&row=1&margin-w=13&title_color=FFFFFF&bg_color=0D1117" />
+  <img src="https://github-streaks.fiedler.sh/?user=urstark&hide_border=true&background=FCF3EB&currStreakLabel=8A7366&ring=F9008F&fire=FCA311&sideLabels=8A7366&currStreakNum=8A7366&sideNums=8A7366&dates=8A7366" height="135" />
+  <img src="https://github-readme-stats-k4xr.vercel.app/api/top-langs/?username=urstark&layout=compact&hide_border=true&title_color=F9008F&text_color=8A7366&bg_color=FCF3EB" height="135" />
 </p>
 
 <br />
@@ -61,10 +43,6 @@ Just someone curious about tech, figuring out how things work under the hood, an
   <a href="mailto:urstarkz@proton.me"><img src="https://img.shields.io/badge/Email-FCF3EB?style=for-the-badge&logo=protonmail&logoColor=FCA311"/></a>
   <a href="https://discordapp.com/users/954717884339355688"><img src="https://img.shields.io/badge/Discord-FCF3EB?style=for-the-badge&logo=discord&logoColor=FCA311"/></a>
   <a href="https://www.telegram.dog/urstarkz"><img src="https://img.shields.io/badge/Telegram-FCF3EB?style=for-the-badge&logo=telegram&logoColor=FCA311"/></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ with Coffee☕ by Stark-FCF3EB?style=for-the-badge&labelColor=0D1117&color=FCA311">
 </p>
 
 <p align="center">
